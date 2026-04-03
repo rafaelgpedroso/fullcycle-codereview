@@ -1,0 +1,1 @@
+Desafio Assinatura de Commits com GPG. O objetivo é aumentar a segurança e a confiabilidade do código através da verificação de identidade. Neste desafio, foi configurado o Git e o GitHub para utilizar chaves GPG, garantindo que commits recebam a assinatura digital de autenticidade.
